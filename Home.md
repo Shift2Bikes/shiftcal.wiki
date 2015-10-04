@@ -10,8 +10,7 @@ You can preview this codebase in action here:
 
 We plan to eventually make this copy of the calendar the “official” calendar: <http://shiftbikes.org/cal>
 
-We have a [private google group](https://groups.google.com/forum/#!forum/shift_hackathon) - 
-Ask [Chris](mailto:gently@gmail.com) or [One](mailto:ohwang00@gmail.com) if you'd like to be invited.
+We have a [private google group](https://groups.google.com/forum/#!forum/shift_hackathon).  You can subscribe from that page.
 
 We also have a communal todo list here: <https://github.com/ShiftGithub/shiftcal/wiki/Todo-List>
 
