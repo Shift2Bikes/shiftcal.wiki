@@ -14,4 +14,5 @@ We have a [private google group](https://groups.google.com/forum/#!forum/shift_h
 Ask [Chris](mailto:gently@gmail.com) or [One](mailto:ohwang00@gmail.com) if you'd like to be invited.
 
 We also have a communal todo list here: <https://github.com/ShiftGithub/shiftcal/wiki/Todo-List>
+
 and a communal done list here: <https://github.com/ShiftGithub/shiftcal/wiki/Done-List>
