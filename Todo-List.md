@@ -28,7 +28,6 @@
 * enhance event view:
      * more icons (?)
 * mobile app?  (momoko as lead?)
-* Adapt the javascript currently running the add an event form to jQuery
 
 ## back-end stuff ##
 * regular backups ***chris has set these up***
