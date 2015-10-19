@@ -1,7 +1,10 @@
-#### This project is compatible with XAMPP an all-in-one apache+mysql+php, which you can run locally
+#### This project is compatible with XAMPP an all-in-one apache+mysql-compatible database+php, which you can run locally.  
+
+**Warning:  this codebase will NOT work with XAMPP if they upgrade beyond php 5.6, so check the version included on the landing pages.**
+
 See the installation instructions for
 [OSX](https://www.apachefriends.org/faq_osx.html),
-[Linux](https://www.apachefriends.org/faq_linux.html) or [Windows](https://www.apachefriends.org/faq_windows.html)
+[Linux](https://www.apachefriends.org/faq_linux.html) or [Windows](https://www.apachefriends.org/faq_windows.html).  If you have XAMPP set up and working, you can skip to the steps under 'Clone Source Code' below.
 
 #### To setup it up manually on OSX, here are step-by-step instructions:
 
