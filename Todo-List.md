@@ -1,5 +1,8 @@
 #Some Ideas for changes to the calendar#
 
+##Engaging contributors to the source code##
+* Advertise to users the fact that they can make changes themselves to the source code and add link to https://github.com/ShiftGithub/shiftcal on the landing page
+
 ##Social integration##
 (@snaptortoise has done some of this work)
 ### facebook "cooperation" ###
