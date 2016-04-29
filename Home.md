@@ -1,17 +1,13 @@
+In 2008, [Steve Kirkendall](https://github.com/kirkendall) developed the Shift Calendar.
+
 In 2013, Zed Bailey & friends attempted to reboot the shift website/calendar, integrating facebook and other event sources into a wordpress-themed site, but the effort was stymied by a lack of agreement on direction forward.
 
-In late 2015, a group of techies has come together to try again to improve the calendar, allowing for ease of development, facebook cooperation and a better mobile experience. Our codebase is stored at:
+In early 2015, at the first [Techies on Bikes Meetup](http://www.meetup.com/Techies-On-Bikes/) event, participants suggested that the group approach Shift and offer help in revamping the Shift Calendar. In fall 2015, the group organized a [hackathon](http://www.meetup.com/Techies-On-Bikes/events/224752422/). The group decided to hold additional hack sessions until they deliver a product that is acceptable to Shift webmasters and existing users and that promises to engage new users and spread bike fun. During the sessions, the group aimed to create a quality code base, which would make it fun and easy for future developers to make contributions.  
+
+Our codebase is stored at:
 
 <https://github.com/ShiftGithub/shiftcal>
-
-You can preview this codebase in action here:
-
-<http://shift2bikes.org/testcal>
 
 We plan to eventually make this copy of the calendar the “official” calendar: <http://shiftbikes.org/cal>
 
 We have a [private google group](https://groups.google.com/forum/#!forum/shift_hackathon).  You can subscribe from that page.
-
-We also have a communal todo list here: <https://github.com/ShiftGithub/shiftcal/wiki/Todo-List>
-
-and a communal done list here: <https://github.com/ShiftGithub/shiftcal/wiki/Done-List>
