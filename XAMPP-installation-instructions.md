@@ -14,8 +14,11 @@ If you don't have XAMPP and want to get it, see the installation instructions fo
 
 ### setup
 
-- Start up apache and mysql.  That's all that's required, but..  
-- You could reconfigure your Apache settings to match what's in the main tutorial, if you wanted to:
+- Start up apache and mysql.  That's all that's required, but reading the rest of this page will it easier to follow the main installation instructions.
+
+### optional - match the main instructions' settings.
+  
+- You could reconfigure your Apache settings to match what's in the main guide:
 ```
 DocumentRoot "/Library/Webserver/Documents"
 <Directory "/Library/Webserver/Documents">
@@ -24,4 +27,4 @@ DocumentRoot "/Library/Webserver/Documents"
 
 - You'll also want to use a different path to 'mysql' - `/Applications/XAMPP/bin/mysql`
 
-- after that, [rejoin the main installation instructions](https://github.com/Shift2Bikes/shiftcal/wiki/in-depth-setup-instructions#xampp
+- now that you know that, [rejoin the main installation instructions](https://github.com/Shift2Bikes/shiftcal/wiki/in-depth-setup-instructions#xampp
