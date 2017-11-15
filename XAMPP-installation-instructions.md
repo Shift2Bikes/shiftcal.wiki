@@ -16,9 +16,11 @@ If you don't have XAMPP and want to get it, see the installation instructions fo
 
 - Start up apache and mysql.  That's all that's required, but..  
 - You could reconfigure your Apache settings to match what's in the main tutorial, if you wanted to:
-> `DocumentRoot "/Library/Webserver/Documents"`
-> `<Directory "/Library/Webserver/Documents">` 
-> _(those two lines should be next to each other and had some other value like `/Applications/XAMPP/xamppfiles/htdocs` before)_
+```
+DocumentRoot "/Library/Webserver/Documents"
+<Directory "/Library/Webserver/Documents">
+```
+> _(there may be more than one instance of those two lines.  But, you only need to edit the ones that are right next to each other and had some other value like `/Applications/XAMPP/xamppfiles/htdocs` before)_
 
 - You'll also want to use a different path to 'mysql' - `/Applications/XAMPP/bin/mysql`
 
