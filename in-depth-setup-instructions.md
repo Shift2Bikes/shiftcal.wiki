@@ -13,7 +13,7 @@ See the installation instructions for
   - `brew tap homebrew/homebrew-php`
   - `brew install php56`
 
-- enable php and mysql (this section needed by everyone)
+- enable php and mysql
   - `sudo apachectl start`
   - Open http://localhost/ in a browser. If page doesn't say "It works!", see below
   - `cd /Library/Webserver/Documents`
@@ -27,7 +27,7 @@ See the installation instructions for
   - `cd /Library/Webserver/Documents`
   - `sudo chmod a+w .`
   - `git clone https://github.com/ShiftGithub/shiftcal.git`
-  - you should now be able to load http://localhost/shiftcal/www and see the calendar (no events in it, though)
+  - you should now be able to load http://localhost/shiftcal/www and see the calendar (no working back-end, and no events in it yet, though)
 
 - Install and adjust MySQL database
   - Download version 5.6: https://dev.mysql.com/downloads/mysql/5.6.html#downloads - choose the 'dmg' version.  Note that you are not required to sign up for an Oracle account - there is a download link at the bottom of the page that asks you to sign up.
