@@ -3,7 +3,7 @@
 There are two ways to setup your development environment on a Mac.  
 
 1. You can use the tools probably already installed on your Mac.  This is probably easiest for a modern mac but if one of the first commands you try fails (php or apachectl) then you should try #2 (XAMPP)
-2. You can download XAMPP, a package that can make setup easier.  If you want to use XAMPP, use [the XAMPP-specific] instructions.  They'll link you back to this page when the setup processes converge :)
+2. You can download XAMPP, a package that can make setup easier.  If you want to use XAMPP, use [the XAMPP-specific](https://github.com/Shift2Bikes/shiftcal/wiki/XAMPP-installation-instructions) instructions.  They'll link you back to this page when the setup processes converge :)
 
 ### To setup it up manually on OSX, here are step-by-step instructions:
 
