@@ -24,7 +24,7 @@ There are two ways to setup your development environment on a Mac.
 - verify php activation by visiting http://localhost/test.php (you should see a PHP configuration listing)
 
 #### Install and adjust MySQL database
-- Download version 5.6: https://dev.mysql.com/downloads/mysql/5.6.html#downloads - choose the 'dmg' version.  _Note that you are not required to sign up for an Oracle account - there is a download link at the bottom of the page that asks you to sign up.-
+- Download version 5.6: https://dev.mysql.com/downloads/mysql/5.6.html#downloads - choose the 'dmg' version.  _Note that you are not required to sign up for an Oracle account - there is a download link at the bottom of the page that asks you to sign up._
 - double-click the DMG file to open it, click the package icon to install
 - in System Preferences, start MySQL server by double clicking on its icon in the bottom row
 - make the directory where PHP's mysql module expects to find a connector to the DB: `sudo mkdir /var/mysql`
