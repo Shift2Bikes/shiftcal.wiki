@@ -15,13 +15,13 @@ There are two ways to setup your development environment on a Mac.
 
 #### enable php
 - `sudo apachectl start`
-- Open http://localhost/ in a browser. If page doesn't say "It works!", seek help.
+- Open http://localhost/ in a browser. If page doesn't say "It works!", stop here and seek help.
 - `cd /Library/Webserver/Documents`
 - In a text editor, create ./test.php with these contents: `<?php phpinfo(); ?>` 
 - in /etc/apache2/httpd.conf:
   - uncomment `LoadModule php5_module libexec/apache2/libphp5.so`
 - `sudo apachectl restart`
-- verify php activation by visiting http://localhost/test.php (you should see a PHP configuration listing)
+- verify php activation by visiting http://localhost/test.php (you should see a PHP configuration listing.  If you don't, stop here and seek help.)
 
 #### Install and adjust MySQL database
 - Download version 5.6: https://dev.mysql.com/downloads/mysql/5.6.html#downloads - choose the 'dmg' version.  _Note that you are not required to sign up for an Oracle account - there is a download link at the bottom of the page that asks you to sign up._
@@ -35,7 +35,7 @@ There are two ways to setup your development environment on a Mac.
 - `cd /Library/Webserver/Documents` # _(XAMPP users use your own setting, maybe /Applications/XAMPP/xamppfiles/htdocs?)_
 - `sudo chmod a+w .`
 - `git clone https://github.com/Shift2Bikes/shiftcal.git`
-- you should now be able to load http://localhost/shiftcal/www and see the calendar (no working back-end, and no events in it yet, though)
+- you should now be able to load http://localhost/shiftcal/www and see the calendar (no working back-end, and no events in it yet, though.  If you don't see that, stop here and seek help.)
 
 #### modify code configuration to match your setup
 - `cd /Library/Webserver/Documents/shiftcal/`
@@ -53,4 +53,4 @@ There are two ways to setup your development environment on a Mac.
   - you've saved the default "shift" database name in config.php.  If not, adjust lines 18/19 before running.
   - you're using the system mysql install.  If not, use XAMPP's mysql, maybe /Applications/XAMPP/bin/mysql ?
 
-Hopefully you've now got a WORKING empty calendar.  [Ping fool for help if not!](mailto:gently@gmail.com)
+Hopefully you've now got a WORKING empty calendar at http://localhost/shiftcal/www !  [Ping fool for help if not!](mailto:gently@gmail.com)
