@@ -35,10 +35,20 @@ See the installation instructions for
   - In Mac System Preferences, start MySQL server by double clicking on its icon in the bottom row
   - make the directory where PHP's mysql module expects to find a connector to the DB: `sudo mkdir /var/mysql`
   - link the DB connector socket into that location: `sudo ln -s /tmp/mysql.sock /var/mysql`
+  - connect to mysql and create a password for root:  `/usr/local/mysql/bin/mysqladmin -u root password YOUR_TOP_SECRET_PASSWORD` # replace that last thing with a password of your choosing :)
 
-- Untar includes.tgz
-  - `cd /Library/Webserver/Documents`
-  - `sudo tar xzf shiftcal/includes.tgz`
-
+- modify configuration to match your setup
+  - `cd /Library/Webserver/Documents/shiftcal/`
+  - `mkdir calendarimages` # where event images will be stored
+  - `cp config.php.example config.php`
+  - edit config.php to include appropriate paths, accounts/passwords, etc.  Change at least:
+     - $DBPASS # should match what you set in the last section
+     - set $PATH to `/shiftcal/www/index.html`
+     - set $IMAGEDIR = "/Library/Webserver/Documents/shiftcal/calendarimages"
+     - set $IMAGEPATH = "/shiftcal/eventimages"
+ 
 - Create an empty MySQL database
-  - `/usr/local/mysql/bin/mysql -uroot < init.sql`
+  - download current schema from http://www.shift2bikes.org/shift_schema.mysql and save in a file of the same name
+  - `/usr/local/mysql/bin/mysql -uroot -p < shift_schema.sql` # this assumes you've saved the default "shift" database name in config.php
+
+You've now got a WORKING empty calendar.
