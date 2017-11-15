@@ -27,4 +27,4 @@ DocumentRoot "/Library/Webserver/Documents"
 
 - You'll also want to use a different path to 'mysql' - `/Applications/XAMPP/bin/mysql`
 
-- now that you know that, [rejoin the main installation instructions](https://github.com/Shift2Bikes/shiftcal/wiki/in-depth-setup-instructions#xampp
+- now that you know that, [rejoin the main installation instructions](https://github.com/Shift2Bikes/shiftcal/wiki/in-depth-setup-instructions#xampp)
