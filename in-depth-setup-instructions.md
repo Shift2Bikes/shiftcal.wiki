@@ -1,6 +1,6 @@
-#### This project is compatible with XAMPP an all-in-one apache+mysql-compatible database+php, which you can run locally.  
+There are two ways to setup your development environment on a Mac:
 
-**Warning:  this codebase will only work with XAMPP for PHP version 5.6, so please download that version from their downloads page.**
+1. This project is compatible with XAMPP an all-in-one apache+mysql-compatible database+php, which you can run locally.  However, this codebase will only work with XAMPP for PHP version 5.6, so please make sure you download and install that version.
 
 See the installation instructions for
 [OSX](https://www.apachefriends.org/faq_osx.html),
@@ -23,7 +23,8 @@ See the installation instructions for
   - finally, run `sudo apachectl restart`
   - verify php activation by visiting http://localhost/index.php (you should see a PHP configuration listing)
 
-- Clone source code
+
+- Clone source code (XAMPP users start here)
   - `cd /Library/Webserver/Documents`
   - `sudo chmod a+w .`
   - `git clone https://github.com/ShiftGithub/shiftcal.git`
@@ -42,13 +43,13 @@ See the installation instructions for
   - `mkdir calendarimages` # where event images will be stored
   - `cp config.php.example config.php`
   - edit config.php to include appropriate paths, accounts/passwords, etc.  Change at least:
-     - $DBPASS # should match what you set in the last section
-     - set $PATH to `/shiftcal/www/index.html`
-     - set $IMAGEDIR = "/Library/Webserver/Documents/shiftcal/calendarimages"
-     - set $IMAGEPATH = "/shiftcal/eventimages"
+     - `$DBPASS` # should match what you set in the last section
+     - set `$PATH` to `/shiftcal/www/index.html`
+     - set `$IMAGEDIR` = "/Library/Webserver/Documents/shiftcal/calendarimages"
+     - set `$IMAGEPATH` = "/shiftcal/eventimages"
  
-- Create an empty MySQL database
+- Create your MySQL database
   - download current schema from http://www.shift2bikes.org/shift_schema.mysql and save in a file of the same name
-  - `/usr/local/mysql/bin/mysql -uroot -p < shift_schema.sql` # this assumes you've saved the default "shift" database name in config.php
+  - `/usr/local/mysql/bin/mysql -uroot -p < shift_schema.sql` # this assumes you've saved the default "shift" database name in config.php.  If not, adjust lines 18/19 before running.
 
 You've now got a WORKING empty calendar.
