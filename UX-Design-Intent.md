@@ -4,6 +4,9 @@ Unique page types:
   * Calendar view
   * Event detail view
   * Add event - anonymously and after authentication
+* Add event
+  * If user is not logged in, they see a message at top "You are not logged in. If you login, your event will be attributed to a verified user, among other benefits." There's a hypertext for "If you login" that leads to the registration/login page. They also see a form with fields that allow them to create non-recurring events.
+  * Users who are logged in can create recurring events.
 * Subgroups:
   * Breakfast on bridges
   * Pedalpalooza
