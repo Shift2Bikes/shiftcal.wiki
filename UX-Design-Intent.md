@@ -19,4 +19,5 @@ Unique page types:
   * Log In
   * User profile
     * Change password
+    * All events they have created
   * Reset password
