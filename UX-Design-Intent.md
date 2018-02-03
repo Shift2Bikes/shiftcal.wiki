@@ -3,6 +3,7 @@ Unique page types:
 * Calendar
   * Calendar view
   * Event detail view
+  * Add event - anonymously and after authentication
 * Subgroups:
   * Breakfast on bridges
   * Pedalpalooza
