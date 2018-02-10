@@ -1,4 +1,5 @@
-Unique page types:
+## Unique page types
+
 * Homepage
 * Calendar
   * Calendar view
@@ -24,3 +25,33 @@ Unique page types:
     * Change password
     * All events they have created
   * Reset password
+
+## Calendar 
+
+### Users
+* Committed Shifties 
+* Into it, but just for Pedalpalooza 
+* Casual bike funnists 
+* Interested (but anxious) novices 
+* Calendar support/management crew 
+* Onlookers who want to find out about bike fun (aka, what on earth just rode past me?)
+
+### Vision
+* Welcoming 
+* Fun 
+* Encouraging  
+* Low stress 
+* Helpful 
+* Friendly 
+* Social 
+* Adaptable 
+* Responsive 
+* Inclusive 
+
+High-level goals, in the spirit of the Agile manifesto ("while there is value in the items on
+the right, we value the items on the left more"): 
+
+* **Welcome the uninitiated** — over speaking to the core in-crowd 
+* **Encourage, facilitate, and document a diverse community** — over being gatekeepers 
+* **What's happening now or very soon is obvious** — over having unbounded choices 
+* **Finding basic info is simple and fast** — over providing everything at once 
