@@ -8,6 +8,7 @@ Improve the existing list view so that we no longer need the similar-but-slightl
     * Shows 5 days of rides: today + next 4 days 
       * During PP, this will still be 50+ rides. Generally 10-15 rides on weekdays, 20-25 on weekends. 
     * Sticks at the top of the view when you scroll down 
+    * Selecting a day in the date strip scrolls the view to that day 
     * When you reach the end of the list and load more rides, it updates the date strip with the next set of dates
 2. For each ride in the list, display some additional attributes in the collapsed summary view 
     * Add location 
