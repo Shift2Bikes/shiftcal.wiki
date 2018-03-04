@@ -18,7 +18,7 @@ Improve the existing list view so that we no longer need the similar-but-slightl
       * replaces (or augments) green/red color-coding 
       * omit for General rides; only show for Family-friendly or Adult Only (21+)
       * links to explanation modal 
-    * Expanded ride detail view stays the same
+    * Expanded ride detail view stays the same, aside from any changes needed to align with the list view
 3. Replace the large PP heading with a smaller PP banner
     * Banner links to a separate page (or opens a modal containing) the full info 
     * This banner will be hidden until PP is near/happening 
