@@ -8,7 +8,7 @@
 
 5. Ordinary citizens make donations to Bikelandia and understand that we use the proceeds for the following:
 - Support to the city's administrators
-- Partners who help the disabled, minorities, women, and other marginalized populations to lead bike rides, speak up, and participate fully in the community
+- Partners who help youth, the disabled, minorities, women, and other marginalized populations to lead bike rides, speak up, and participate fully in the community
 - Partners who maintain equipment that ride leaders may borrow (music sound systems, trailers, disco lights) 
 - Web developers (meeting space, recruitment, snacks, tokens of appreciation) 
 - Possibly, a stipend for webmasters, who address emergencies
