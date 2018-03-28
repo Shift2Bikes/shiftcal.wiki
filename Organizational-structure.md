@@ -67,6 +67,9 @@ Github repo for Shift2Bikes/shift-docs
 - Jon Garrison has write access
 - Stephanie Caron Pare has write access
 
+Newsletter
+- Steven Leskin is manager
+
 ## Management and communication tools
 
 Bikelandia Slack Channel
@@ -76,4 +79,7 @@ Taiga product management tool
 - One Hwang is owner
 
 Techies on Bikes Meetup Group
+- One Hwang is owner
+
+Shift Hackathon Google Group
 - One Hwang is owner
