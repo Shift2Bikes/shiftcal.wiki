@@ -1,8 +1,17 @@
-Github repo for Shift2Bikes
-- One Hwang is owner
+Github repo for Shift2Bikes/shiftcal
+- One Hwang is admin
+- Vincent Khougaz is admin
+- Chris McCraw has write access
+- Josh Hetrick has write access
+- Jon Garrison has write access
+- Stephanie Caron Pare has write access
+
+Github repo for Shift2Bikes/shift-docs
+- One Hwang is admin
 - Vincent Khougaz is admin
 - Chris McCraw is admin
-- Josh Hetrick has write access and can merge pull requests
+- Jon Garrison has write access
+- Stephanie Caron Pare has write access
 
 DNS Records
 - Chris McCraw
