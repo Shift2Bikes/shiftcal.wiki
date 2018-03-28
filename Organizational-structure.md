@@ -1,0 +1,79 @@
+## Who makes decisions at Shift?
+- Ken Southerland, Ayleen Crotty, Jonathan Maus, Brian Scrivner, Jon van Oast, and about five other individuals founded Shift in 2002.
+- Chris McCraw serves as Treasurer of Shift. He has sole control over the budget and DNS records.
+- Ayleen Crotty is the founder of FilmedByBike. 
+- Jonathan Maus is the founder of BikePortland.
+- Chris McCraw and Brian Scrivner maintain the RiseUp email list, which has 900+ members.
+- Chris McCraw, Brian Scrivner, and Esther Harlow managed Shift's social media accounts. However, Sarah Vorun may be the new person taking on this responsibility.
+- Chris McCraw and Brian Scrivner edited the content of the print Pedalpalooza calendar.
+- Meghan Sinnott maintains Shift's relationship with the Mercury so that it prints the Pedalpalooza calendar.
+- Chris McCraw manages the team of art judges and hires the artist who makes the Pedalpalooza poster
+- Ken Southerland hosts parties at his house that aren't official Shift gatherings but that many people at Shift attend.
+
+## Umbrella
+- Shift is a project of Umbrella, a 501(c)3 organization
+- Umbrella does not do any governance. It serves solely as a fiscal sponsor. For each of its projects, it allows only one representative to speak on its behalf to Umbrella.
+- Chris McCraw is Shift's representative to Umbrella. 
+- Ben Foote is President of Umbrella. He has informed One Hwang that he supports Bikelandia in Feb 2018.
+- Lale Santelices is the Umbrella board member who coordinates with Chris.
+- Stephen Upchurch and Kirk Paulson are board members who are in communication with One Hwang.
+
+## Partners
+- Eric Thornburg is the sponsor for new GCP web servers. 
+- Chris McCraw is the sponsor for Netlify hosting.
+
+## Control to web servers
+
+CanvasDreams web server
+- Chris McCraw has sole access to CanvasDreams control panel. He has SSH key access and can modify/delete calendar event data.
+- One Hwang has SSH key access and can modify/delete calendar event data.
+- Vincent Khougaz has SSH key access.
+- Chris Anderson has SSH key access.
+- Josh Hetrick has SSH key access and can modify/delete calendar event data.
+- Brian Scrivner, Steve Kirkendall, and Thom Wilbur may have privileges that allow them to change the website.
+
+API Server to Fun calendar
+- Vincent Khougaz
+
+Netlify hosting
+- Chris McCraw
+- Vincent Khougaz
+
+Google Cloud Platform Server
+- One Hwang is admin
+- Vincent Khougaz is admin
+
+## Website Customer Service
+- When people have trouble using the website, they email bikecal@shift2bikes.org
+- Chris McCraw determines membership on the bikecal email list and is head of support.
+- One Hwang is a customer support agent
+- Brian Scrivner is a customer support agent
+- Josh Hetrick is a customer support agent
+
+## Web Development
+
+Github repo for Shift2Bikes/shiftcal
+- One Hwang is admin
+- Vincent Khougaz is admin
+- Chris McCraw has write access
+- Josh Hetrick has write access
+- Jon Garrison has write access
+- Stephanie Caron Pare has write access
+
+Github repo for Shift2Bikes/shift-docs
+- One Hwang is admin
+- Vincent Khougaz is admin
+- Chris McCraw is admin
+- Jon Garrison has write access
+- Stephanie Caron Pare has write access
+
+## Management and communication tools
+
+Bikelandia Slack Channel
+- One Hwang is owner
+
+Taiga product management tool
+- One Hwang is owner
+
+Techies on Bikes Meetup Group
+- One Hwang is owner
