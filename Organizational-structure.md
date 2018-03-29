@@ -30,7 +30,8 @@ CanvasDreams web server
 - Vincent Khougaz has SSH key access.
 - Chris Anderson has SSH key access.
 - Josh Hetrick has SSH key access and can modify/delete calendar event data.
-- Brian Scrivner, Steve Kirkendall, and Thom Wilbur may have privileges that allow them to change the website.
+- Brian Scrivner can modify/delete calendar event data. 
+- Steve Kirkendall and Thom Wilbur may have privileges that allow them to change the website.
 
 API Server to Fun calendar
 - Vincent Khougaz
