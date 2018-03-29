@@ -52,6 +52,8 @@ Google Cloud Platform Server
 
 ## Web Development
 
+Vincent Khougaz is the CTO
+
 Github repo for Shift2Bikes/shiftcal
 - One Hwang is admin
 - Vincent Khougaz is admin
