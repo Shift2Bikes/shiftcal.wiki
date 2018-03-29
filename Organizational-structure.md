@@ -72,16 +72,8 @@ Github repo for Shift2Bikes/shift-docs
 Newsletter
 - Steven Leskin is manager
 
-## Management and communication tools
-
-Bikelandia Slack Channel
-- One Hwang is owner
-
-Taiga product management tool
-- One Hwang is owner
-
-Techies on Bikes Meetup Group
-- One Hwang is owner
-
-Shift Hackathon Google Group
-- One Hwang is owner
+Management and communication tools
+- One Hwang is owner of Bikelandia Slack Channel
+- One Hwang is owner of Taiga product management tool 
+- One Hwang is owner of Techies on Bikes Meetup Group
+- One Hwang is owner of Shift Hackathon Google Group
