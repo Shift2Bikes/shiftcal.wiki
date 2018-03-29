@@ -1,14 +1,14 @@
 ## Who makes decisions at Shift?
-- Ken Southerland, Ayleen Crotty, Jonathan Maus, Brian Scrivner, Jon van Oast, and about five other individuals founded Shift in 2002.
 - Chris McCraw serves as Treasurer of Shift. He has sole control over the budget and DNS records.
-- Ayleen Crotty is the founder of FilmedByBike. 
-- Jonathan Maus is the founder of BikePortland.
+- Meghan Sinott and Carl Wallace manage the World Naked Bike Ride, which is a project of Shift, but most participants don't identify as Shifties.
+- Meghan Sinott coordinates the Midnight Mystery Ride.
+- Timo Forsberg, Erinne Goodell, Andrew Kreps, and John Karabaic coordinate Breakfast on Bridges. 
 - Chris McCraw and Brian Scrivner maintain the RiseUp email list, which has 900+ members.
 - Chris McCraw, Brian Scrivner, and Esther Harlow managed Shift's social media accounts. However, Sarah Vorun may be the new person taking on this responsibility.
-- Chris McCraw and Brian Scrivner edited the content of the print Pedalpalooza calendar.
+- Chris McCraw and Brian Scrivner manage the content of the print Pedalpalooza calendar.
 - Meghan Sinnott maintains Shift's relationship with the Mercury so that it prints the Pedalpalooza calendar.
-- Chris McCraw manages the team of art judges and hires the artist who makes the Pedalpalooza poster
-- Ken Southerland hosts parties at his house that aren't official Shift gatherings but that many people at Shift attend.
+- Chris McCraw manages the team of art judges and hires the artist who makes the Pedalpalooza poster.
+- Ken Southerland, Ayleen Crotty, Jonathan Maus, Brian Scrivner, Jon van Oast, and about five other individuals founded Shift in 2002. Most of them are not active, but their status can still influence Shift. Ayleen Crotty is the founder of FilmedByBike, for which many members of Shift volunteer. Jonathan Maus is the founder of BikePortland blog, which used to provide a link to Shift, but no longer. Ken Southerland hosts parties at his house that aren't official Shift gatherings but that many people at Shift attend.
 
 ## Umbrella
 - Shift is a project of Umbrella, a 501(c)3 organization
