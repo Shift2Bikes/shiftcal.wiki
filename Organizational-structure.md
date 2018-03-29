@@ -1,7 +1,8 @@
 ## Who makes decisions at Shift?
 - Chris McCraw serves as Treasurer of Shift. He has sole control over the budget and DNS records.
-- Meghan Sinott and Carl Wallace manage the World Naked Bike Ride, which is a project of Shift, but most participants don't identify as Shifties.
+- Meghan Sinnott manages the World Naked Bike Ride (WNBR). Shift owns WNBR even though most participants, including the ride leader, Carl Wallace, don't identify as Shifties.
 - Meghan Sinott coordinates the Midnight Mystery Ride.
+- MoveByBike is a team that hosts sporadic events. 
 - Timo Forsberg, Erinne Goodell, Andrew Kreps, and John Karabaic coordinate Breakfast on Bridges. 
 - Chris McCraw and Brian Scrivner maintain the RiseUp email list, which has 900+ members.
 - Chris McCraw, Brian Scrivner, and Esther Harlow managed Shift's social media accounts. However, Sarah Vorun may be the new person taking on this responsibility.
@@ -44,20 +45,13 @@ Google Cloud Platform Server
 - One Hwang is admin
 - Vincent Khougaz is admin
 
-## Website Customer Service
-- When people have trouble using the website, they email bikecal@shift2bikes.org
-- Chris McCraw determines membership on the bikecal email list and is head of support.
-- One Hwang is a customer support agent
-- Brian Scrivner is a customer support agent
-- Josh Hetrick is a customer support agent
-
 ## Web Development
 
 Team
 - Vincent Khougaz is Chief Technology Officer
 - Josh Hetrick is UX Designer and front-end engineer, specializing in accessibility
-- Stephanie Caron Pare is front-end engineer, Hugo and React.js
-- Steven Leskin will write technical newsletter, help with testing, and help with front-end engineer
+- Stephanie Caron Pare is front-end engineer, specializing in Hugo and React.js
+- Steven Leskin will write technical newsletter, help with testing, and serve as front-end engineer
 - Jon Garrison is back-end engineer
 
 Github repo for Shift2Bikes/shiftcal
@@ -80,3 +74,10 @@ Management and communication tools
 - One Hwang owns Taiga product management tool 
 - One Hwang owns Techies on Bikes Meetup Group
 - One Hwang owns Shift Hackathon Google Group
+
+## Website Customer Service
+- When people have trouble using the website, they email bikecal@shift2bikes.org
+- Chris McCraw determines membership on the bikecal email list and is head of support.
+- One Hwang is a customer support agent
+- Brian Scrivner is a customer support agent
+- Josh Hetrick is a customer support agent
