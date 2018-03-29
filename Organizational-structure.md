@@ -52,7 +52,12 @@ Google Cloud Platform Server
 
 ## Web Development
 
-Vincent Khougaz is the CTO
+Team
+- Vincent Khougaz is Chief Technology Officer
+- Josh Hetrick is UX Designer and front-end engineer, specializing in accessibility
+- Stephanie Caron Pare is front-end engineer, Hugo and React.js
+- Steven Leskin will write technical newsletter, help with testing, and help with front-end engineer
+- Jon Garrison is back-end engineer
 
 Github repo for Shift2Bikes/shiftcal
 - One Hwang is admin
@@ -69,11 +74,8 @@ Github repo for Shift2Bikes/shift-docs
 - Jon Garrison has write access
 - Stephanie Caron Pare has write access
 
-Newsletter
-- Steven Leskin is manager
-
 Management and communication tools
-- One Hwang is owner of Bikelandia Slack Channel
-- One Hwang is owner of Taiga product management tool 
-- One Hwang is owner of Techies on Bikes Meetup Group
-- One Hwang is owner of Shift Hackathon Google Group
+- One Hwang owns Bikelandia Slack Channel
+- One Hwang owns Taiga product management tool 
+- One Hwang owns Techies on Bikes Meetup Group
+- One Hwang owns Shift Hackathon Google Group
