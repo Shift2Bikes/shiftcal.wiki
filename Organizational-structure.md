@@ -53,6 +53,7 @@ Team
 - Stephanie Caron Pare is front-end engineer, specializing in Hugo and React.js
 - Steven Leskin will write technical newsletter, help with testing, and serve as front-end engineer
 - Jon Garrison is back-end engineer
+- One Hwang is cheerleader
 
 Github repo for Shift2Bikes/shiftcal
 - One Hwang is admin
