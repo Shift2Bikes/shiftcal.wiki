@@ -76,8 +76,8 @@ Management and communication tools
 - One Hwang owns Shift Hackathon Google Group
 
 ## Website Customer Service
-- When people have trouble using the website, they email bikecal@shift2bikes.org
-- Chris McCraw determines membership on the bikecal email list and is head of support.
+- When people have trouble using the website, they email bikecal@shift2bikes.org. Most requests for help are about lost emails that contain links to manage events
+- Chris McCraw determines membership on the bikecal email list and is head of support
 - One Hwang is a customer support agent
 - Brian Scrivner is a customer support agent
 - Josh Hetrick is a customer support agent
