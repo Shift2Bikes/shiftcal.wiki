@@ -9,7 +9,7 @@ Objectives:
 
 2. Teach each other skills
 - Team understands that the best ways to learn often involve teaching
-- Team members are open to learning
+- Team members are open to learning and willing to abandon old habits
 
 3. Open-source and open-data
 - Ordinary people can use our work to make further contributions to bicycling
