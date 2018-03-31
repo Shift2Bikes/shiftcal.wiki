@@ -4,7 +4,7 @@
 - Carl Wallace and Matheas Michaels served as ride leaders of last year's World Naked Bike Ride. They feel no connection to Shift.
 - Meghan Sinnott coordinates the Midnight Mystery Ride.
 - MoveByBike is a team that hosts sporadic events, once a year or once every two years. 
-- Timo Forsberg, Erinne Goodell, Andrew Kreps, and John Karabaic coordinate Breakfast on Bridges. 
+- Timo Forsberg, Erinne Goodell, Andrew Kreps, and John Karabaic coordinate Breakfast on Bridges, which is now a separate project under Umbrella. 
 - Chris McCraw and Brian Scrivner maintain the RiseUp email list, which has 900+ members.
 - Chris McCraw, Brian Scrivner, and Esther Harlow managed Shift's social media accounts. However, Sarah Vorun may be the new person taking on this responsibility.
 - Chris McCraw and Brian Scrivner manage the content of the print Mercury Pedalpalooza calendar.
