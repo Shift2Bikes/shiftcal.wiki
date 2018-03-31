@@ -1,5 +1,5 @@
 ## Who makes decisions at Shift?
-- Chris McCraw serves as Treasurer of Shift. He has sole control over the budget and DNS records.
+- Chris McCraw serves as Treasurer of Shift. He has control over the budget and DNS records.
 - Meghan Sinnott, who does not identify as a Shiftie, manages the World Naked Bike Ride, which is owned by Shift. She coordinates the fundraisers, permitting, and ride leaders.
 - Carl Wallace and Matheas Michaels served as ride leaders of last year's World Naked Bike Ride. They feel no connection to Shift.
 - Meghan Sinnott coordinates the Midnight Mystery Ride.
