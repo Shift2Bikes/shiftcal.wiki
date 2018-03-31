@@ -1,6 +1,6 @@
 Problem: Techies want to help people to bike, but have limited means to make contributions. Thus, there are few innovations that can change the landscape for bicycling, and everyday people face air pollution, alienation, obesity, and traffic.
 
-Solution: Bikelandia will be an open-source community where techies empower bicyclists and teach each other skills. 
+Solution: Bikelandia is an open-source community where techies empower bicyclists and teach each other skills. By creating products that are fun to use, we help propagate rapid social change.
 
 Objectives:
 
@@ -20,3 +20,7 @@ Objectives:
 - Ride groups can blog and come together
 - Our users have a strong sense of community, and work with us to foster equality and freedom in the world, encouraging marginalized populations to participate fully
 
+5. Fun to use
+- Our primary audience is not government or a central authority.
+- Users get instant gratification when they create content, knowing they helped their peers.
+- Users find information relevant to their location.
