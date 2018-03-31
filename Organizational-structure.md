@@ -15,7 +15,7 @@
 - Shift is a project of Umbrella, a 501(c)3 organization
 - Umbrella does not do any governance. It serves solely as a fiscal sponsor. For each of its projects, it allows only one representative to speak on its behalf to Umbrella.
 - Chris McCraw is Shift's representative to Umbrella. 
-- Ben Foote is President of Umbrella. He has informed One Hwang that he supports Bikelandia in Feb 2018.
+- Ben Foote is President of Umbrella.
 - Lale Santelices is the Umbrella board member who coordinates with Chris.
 - Stephen Upchurch and Kirk Paulson are board members who are in communication with One Hwang.
 
