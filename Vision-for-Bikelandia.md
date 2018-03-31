@@ -1,14 +1,22 @@
-1. Volunteer web developers have fun writing code and express themselves fully.
+Problem: Techies want to help people to bike, but have limited means to make contributions.
 
-2. Ordinary citizens who wish to organize bike rides are empowered to describe their goals, engage attendees, and receive feedback without interference from a central curator.
+Solution: Bikelandia will be an open-source community where techies empower bicyclists and teach each other skills.
 
-3. The city's administrators take proactive measures to promote respect and inspire activity. They are empowered to respond to reports of hate speech and sexual harassment. They determine their own branding. For example, Portland is Shift/Pedalpalooza, but other cities can choose some other identity.
+Objectives:
 
-4. Bystanders, data scientists, and app developers can make queries and obtain access to data in real time. 
+1. Community
+- Team members pursue their interests and take initiative with the understanding that they will receive support from others
 
-5. Ordinary citizens make donations to Bikelandia and understand that we use the proceeds for the following:
-- Support to the city's administrators
-- Partners who help youth, the disabled, minorities, women, and other marginalized populations to lead bike rides, speak up, and participate fully in the community
-- Partners who maintain equipment that ride leaders may borrow (music sound systems, trailers, disco lights) 
-- Web developers (meeting space, recruitment, snacks, tokens of appreciation) 
-- Possibly, a stipend for webmasters, who address emergencies
+2. Teach each other skills
+- Team understands that the best ways to learn often involve teaching
+- Team members are open to learning
+
+3. Open-source and open-data
+- Ordinary people can use our work to make further contributions to bicycling
+
+4. Empower bicyclists
+- Users discover bike events
+- Users organize bike events and engage attendees
+- Ride groups can blog and come together
+- Our users also have a strong sense of community, and work with us to foster equality and freedom in the world, encouraging marginalized populations to participate fully
+
