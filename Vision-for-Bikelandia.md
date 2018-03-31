@@ -1,6 +1,6 @@
-Problem: Techies want to help people to bike, but have limited means to make contributions.
+Problem: Techies want to help people to bike, but have limited means to make contributions. Thus, there are few innovations that can change the landscape for bicycling, and everyday people face air pollution, alienation, obesity, and traffic.
 
-Solution: Bikelandia will be an open-source community where techies empower bicyclists and teach each other skills.
+Solution: Bikelandia will be an open-source community where techies empower bicyclists and teach each other skills. 
 
 Objectives:
 
