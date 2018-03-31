@@ -15,8 +15,8 @@ Objectives:
 - Ordinary people can use our work to make further contributions to bicycling
 
 4. Empower bicyclists
-- Users discover bike events
-- Users organize bike events and engage attendees
+- Our users discover bike events
+- Our users organize bike events and engage attendees
 - Ride groups can blog and come together
-- Our users also have a strong sense of community, and work with us to foster equality and freedom in the world, encouraging marginalized populations to participate fully
+- Our users have a strong sense of community, and work with us to foster equality and freedom in the world, encouraging marginalized populations to participate fully
 
