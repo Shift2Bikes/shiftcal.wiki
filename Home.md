@@ -6,7 +6,7 @@ In early 2015, at the first [Techies on Bikes Meetup](http://www.meetup.com/Tech
 
 Our codebase is stored at:
 
-<https://github.com/ShiftGithub/shiftcal>
+<https://github.com/Shift2Bikes/shiftcal>
 
 We plan to eventually make this copy of the calendar the “official” calendar: <http://shiftbikes.org/cal>
 
