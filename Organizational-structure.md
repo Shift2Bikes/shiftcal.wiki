@@ -20,7 +20,7 @@
 - Chris McCraw is Shift's representative to Umbrella
 - Ben Foote is President of Umbrella
 - Lale Santelices is the Umbrella board member who coordinates with Chris
-- Stephen Upchurch and Kirk Paulson are board members who are in communication with One Hwang
+- Kirk Paulson and Lale Santelices are board members who are in communication with One Hwang
 
 ## Web Development (Bikelandia)
 
