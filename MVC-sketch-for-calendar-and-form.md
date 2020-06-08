@@ -1,1 +1,0 @@
-[MVC whiteboard sketch](https://www.dropbox.com/s/fot7i29e1galt1r/MVC-sketch-calendar-and-form-sm.jpg).
